@@ -1,5 +1,3 @@
-pi-approve.js
-
 const API_BASE = "https://api.minepi.com/v2";
 const EXPECTED_AMOUNT = 0.5;
 const EXPECTED_MEMO = "Pourboire - DiGiT Espace Culturel";
